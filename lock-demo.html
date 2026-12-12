@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Lock Screen</title>
+<script>window.KITA_LOCK_CONFIG={APP_NAME:'Nama Aplikasi Anda'};</script>
+<script src="kita-lock.js"></script>
+</head><body style="font-family:system-ui;padding:40px">
+<h1>Aplikasi Anda</h1><p>Halaman ini hanya tampil setelah token valid.</p>
+<script>KitaLock.onUnlock(function(){console.log('Aplikasi dibuka untuk', KitaLock.owner())});</script>
+</body></html>
