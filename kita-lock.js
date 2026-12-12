@@ -85,7 +85,8 @@
     '#kita-lock button{padding:14px;font:600 16px system-ui,sans-serif;border:0;border-radius:12px;background:#12284c;color:#fff;cursor:pointer}' +
     '#kita-lock button:disabled{opacity:.55;cursor:wait}' +
     '#kita-lock .err{min-height:22px;color:#ed1c24;font-size:14px}' +
-    '#kita-lock p{margin:14px 0 0;font-size:14px;color:#4a5a78;max-width:380px}';
+    '#kita-lock p{margin:14px 0 0;font-size:14px;color:#4a5a78;max-width:380px}' +
+    '#kita-lock a{color:#1a56db;font-weight:700;text-decoration:underline;cursor:pointer}';
 
   function addStyle() {
     if (document.getElementById('kita-lock-css')) return;
@@ -99,7 +100,7 @@
       '<form id="kita-form" autocomplete="off"><input id="kita-token" type="text" placeholder="Masukkan Token" ' +
       'autocapitalize="characters" autocomplete="off" spellcheck="false"><button type="submit">Aktivasi</button>' +
       '<div class="err" id="kita-err" role="alert"></div></form>' +
-      '<p>Silahkan Masukkan Token Anda.<br>Untuk Mendapatkan Token Aktivasi silahkan hubungi<br><b>WA : 0875 5699 9247</b></p>';
+      '<p>Yuuukkk... ngobrol....<br>Langsung <a href="https://bit.ly/4kaQNUK" target="_blank" rel="noopener noreferrer">KLIK INI AJA</a></p>';
     document.body.appendChild(root);
     root.querySelector('#kita-form').addEventListener('submit', onSubmit);
     watch();
